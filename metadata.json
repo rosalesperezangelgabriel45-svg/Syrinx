@@ -1,0 +1,6 @@
+{
+  "name": "Syrinx — Estudio de Flauta",
+  "description": "Transforma canciones en notas para flauta dulce, aprende cada digitación con sonido y pentagrama, y reconoce o transcribe notas de flauta en tiempo real.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
